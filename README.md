@@ -45,7 +45,7 @@ The dataset contains information about real estate properties including:
 
 # Dashboard Walkthrough Video
 
-https://drive.google.com/file/d/1NoL8wGu1t9WL4uB16Ud7VHRivTNHb9mm/view?usp=drive_link
+https://drive.google.com/file/d/1SI5ffinl2OaVA73auzRuLoTMpRbVGRAv/view?usp=sharing
 ---
 
 # Dashboard Structure
@@ -65,7 +65,6 @@ This page acts as the landing page for dashboard navigation and project introduc
 * Dashboard branding and UI design
 * Interactive page navigation
 
-<img width="971" height="729" alt="image" src="https://github.com/user-attachments/assets/f23c520e-ffdc-45f2-846e-83856260ad2e" />
 
 ---
 
